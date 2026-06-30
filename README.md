@@ -46,4 +46,4 @@ driver-drowsiness-detection-system/
 - Configurable sensitivity thresholds
 
 ## Author
-Built by [Your Name] — [LinkedIn/Portfolio link]
+Built by Ahmed Baber — https://www.linkedin.com/in/ahmed-baber
